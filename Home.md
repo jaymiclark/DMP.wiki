@@ -1,4 +1,4 @@
-Welcome to the DMP wiki!
+Welcome to the Digital Media Production wiki!
 
 The Gantt Chart can be found here:
 
