@@ -1,4 +1,4 @@
-I've written the bulk of the artefact concept and vision and it is no up on Google Docs.
+I've written the bulk of the artefact concept and vision and it is now up on Google Docs. I used different parts of each of our summaries to make sure it was fair.
 
 Seeing as this part of the portfolio is to be worked on as a group, I'd appreciate it if you could read through it and we can discuss changes on Friday.
 
