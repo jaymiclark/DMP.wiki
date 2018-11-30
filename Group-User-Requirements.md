@@ -15,3 +15,9 @@ Bellow are the PC requirements needed to run a virtual reality headset with cons
 -_Aaron_
 
 https://docs.google.com/document/d/170jAhsQ4lN4I0LE12yIaXHdjE7WFJNETOuVc3GzSacU/edit?usp=sharing
+
+# The production requirements can be found here:
+
+-_Harry_
+
+https://drive.google.com/open?id=10LxNhgkQVCFOWbsDCPy0Km8Gb6su_maS
