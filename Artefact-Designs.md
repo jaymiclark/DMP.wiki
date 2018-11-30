@@ -1,10 +1,10 @@
 # Group Collaboration:
 
-## Artefact & Designs Documentation:
+## Artefact Designs Documentation:
 
-Please upload all of your designs under your specific sub-header in the wiki, as well as uploading your designs to the group documentation for artefact and designs document.
+Please upload all of your designs under your specific sub-header in the wiki, as well as uploading your designs to the group documentation for artefact designs.
 
-Please copy & paste this document for your artefact and designs section of your report:
+Please copy & paste this document to your artefact designs section of your report:
 
 ## Group Heuristic Evaluation
 
