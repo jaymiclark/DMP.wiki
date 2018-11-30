@@ -32,6 +32,13 @@ I used photographs from the Thomas Cook website so that we can base the models o
 
 Let me know your thoughts?
 
+## Hotel Room Floor Plans
+
+These are the hotel room floorplans, created by Jaymi and Harry.
+
+Superior Room
+https://ibb.co/JcFpcQK
+
 # Harry's Designs:
 
 # Winson's Designs:
