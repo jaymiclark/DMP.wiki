@@ -2,6 +2,16 @@
 
 # Jaymi's Designs:
 
+## Moodboard:
+
+I have created a Moodboard to illustrate a concept design of the environment of various parts of the hotel.
+
+https://drive.google.com/file/d/1w3TuQwo9O42XM8FwSSBntYF4bonPXTfI/view?usp=sharing
+
+I used photographs from the Thomas Cook website so that we can base the models on a real hotel and have used key words from the press release to help get across the USP's of the new Cook's Club experience. I tried to include photo's from a variety of different angles and parts of the hotel to help us get a feel of the vibe Thomas Cook are going for.
+
+Let me know your thoughts?
+
 # Harry's Designs:
 
 # Winson's Designs:
