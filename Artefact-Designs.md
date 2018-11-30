@@ -14,6 +14,20 @@ https://docs.google.com/document/d/1jLBmYjyL6SLaJS4X7z38iXSof--_2b4OXfFD_zhvCkw/
 
 # Aaron's Designs:
 
+Bellow are some of the modelling tests made for the VR holiday rooms. 
+
+## Table:
+
+https://ibb.co/N7f9nVH
+
+https://ibb.co/2dtWB9W
+
+## Bed Side:
+
+https://ibb.co/S3ndhWK
+
+https://ibb.co/tx6QTGx
+
 # Jaymi's Designs:
 
 ## Storyboard: ![](https://ibb.co/bD0hwV)
