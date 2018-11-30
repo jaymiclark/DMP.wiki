@@ -18,7 +18,7 @@ Lodging - Detailing the rooms with alternate models and assets to deviate betwee
 
 Movement in VR - How the player will move around in a virtual environment.
 
-Event Based Mecahnics - How the player will interact and participate in the resort's activities.
+Event Based Mechanics - How the player will interact and participate in the resort's activities.
 
 User Controls - How the player will be able to control their virtual reality avatar using a VR controller.
 
