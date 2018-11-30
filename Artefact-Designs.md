@@ -55,7 +55,7 @@ https://ibb.co/JcFpcQK
 
 # Harry's Designs:
 
-## Pre-production Resort design ideas.
+## Pre-production Resort design ideas
 
 https://docs.google.com/document/d/1B8-AjPkqQtb5WUXYX7WRgy453gMrNVyKbwFoM_9K0aY/edit?usp=sharing
 
