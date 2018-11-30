@@ -6,9 +6,11 @@ Please upload all of your designs under your specific sub-header in this page of
 
 Please copy & paste this document to your artefact designs section of your report:
 
+https://docs.google.com/document/d/1oPw3pBeasHUHw1AZ-UmEVU_f93s2A1V8IpNZNLXRa-g/edit#heading=h.rdql2z9bqp5y
+
 ## Group Heuristic Evaluation
 
-This is for the artefact designs section of the report.
+This is for the artefact designs section of the report:
 
 https://docs.google.com/document/d/1jLBmYjyL6SLaJS4X7z38iXSof--_2b4OXfFD_zhvCkw/edit#
 
