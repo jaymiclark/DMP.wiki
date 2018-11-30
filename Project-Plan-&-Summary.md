@@ -12,5 +12,14 @@ The design phase will include tasks such as external environment design, user in
 
 ## Art:
 
+Lodging - Detailing the rooms with alternate models and assets to deviate between the standard and the deluxe.
 
 ## Development:
+
+Movement in VR - How the player will move around in a virtual environment.
+
+Event Based Mecahnics - How the player will interact and participate in the resort's activities.
+
+User Controls - How the player will be able to control their virtual reality avatar using a VR controller.
+
+User Menu & Navigation - How the player moves in-between different locations such as their hotel room and different activities.
