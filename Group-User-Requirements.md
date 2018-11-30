@@ -4,4 +4,4 @@ In our individual reports, we will also create a specification based on our resp
 
 Link to the Group User Requirements:
 
- https://docs.google.com/document/d/12cpUu2E6-4XPxnFjLnVyIjVQwu8zYeirI_o9Gp50ooU/edit#
+https://docs.google.com/document/d/12cpUu2E6-4XPxnFjLnVyIjVQwu8zYeirI_o9Gp50ooU/edit#
