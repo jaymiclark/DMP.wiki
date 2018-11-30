@@ -16,13 +16,13 @@ https://docs.google.com/document/d/1jLBmYjyL6SLaJS4X7z38iXSof--_2b4OXfFD_zhvCkw/
 
 Bellow are some of the modelling tests made for the VR holiday rooms. 
 
-## Table:
+## 3D Table Model:
 
 https://ibb.co/N7f9nVH
 
 https://ibb.co/2dtWB9W
 
-## Bed Side:
+## 3D Bed Side Model:
 
 https://ibb.co/S3ndhWK
 
