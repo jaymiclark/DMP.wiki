@@ -34,6 +34,9 @@ https://ibb.co/tx6QTGx
 
 https://ibb.co/nqiVVV
 
+## Asset Drawings:
+https://ibb.co/sJNyK9F
+
 # Jaymi's Designs:
 
 ## Final Storyboard:
