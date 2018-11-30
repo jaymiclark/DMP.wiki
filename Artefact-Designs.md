@@ -1,5 +1,11 @@
 # Group Collaboration:
 
+## Artefact & Designs Documentation:
+
+Please upload all of your designs under your specific sub-header as well as the group documentation for artefact and designs.
+
+Please copy & paste this document for your artefact and designs section of your report:
+
 ## Heuristic Evaluation for Playability
 
 This is for the artefact and designs section of the report.
