@@ -6,7 +6,7 @@ https://docs.google.com/spreadsheets/d/1Wfvf3UCRwgWRfdjzdeI-WojFVQnqcfFqo9b4Fxel
 
 Individual Idea Summary:
 
-Each group member wrote up their own version of 
+Each group member wrote up their own version of the artefact's concept and vision. This is then used to form the group documentation of the artefact concept and vision.
 
 https://docs.google.com/document/d/1LK5JChHCfIx8waoIMpMnz3LXsjfqTUOgd3xxr17feP0/edit?usp=sharing
 
