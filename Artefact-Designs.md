@@ -34,7 +34,7 @@ https://ibb.co/nqiVVV
 
 # Jaymi's Designs:
 
-## Storyboard: ![](https://ibb.co/bD0hwV)
+## Final Storyboard:
 
 I've done a more updated storyboard, let me know your thoughts
 
