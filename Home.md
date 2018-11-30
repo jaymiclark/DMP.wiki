@@ -4,7 +4,7 @@ The Gantt Chart can be found here:
 
 https://docs.google.com/spreadsheets/d/1Wfvf3UCRwgWRfdjzdeI-WojFVQnqcfFqo9b4Fxelygs/edit?usp=sharing
 
-Idea Summary:
+Individual Idea Summary:
 
 https://docs.google.com/document/d/1LK5JChHCfIx8waoIMpMnz3LXsjfqTUOgd3xxr17feP0/edit?usp=sharing
 
