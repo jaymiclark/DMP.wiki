@@ -1,10 +1,10 @@
-Welcome to the Digital Media Production wiki!
+# Welcome to the Digital Media Production wiki!
 
 The Gantt Chart can be found here:
 
 https://docs.google.com/spreadsheets/d/1Wfvf3UCRwgWRfdjzdeI-WojFVQnqcfFqo9b4Fxelygs/edit?usp=sharing
 
-Individual Idea Summary:
+## Individual Idea Summary:
 
 Each group member wrote up their own version of the artefact's concept and vision. This is then used to form the group documentation of the artefact concept and vision.
 
