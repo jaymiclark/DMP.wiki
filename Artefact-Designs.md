@@ -32,7 +32,7 @@ I used photographs from the Thomas Cook website so that we can base the models o
 
 Let me know your thoughts?
 
-## Hotel Room Floor Plans
+## Hotel Room Design
 
 These are the hotel room floorplans, created by Jaymi and Harry.
 
@@ -41,7 +41,7 @@ https://ibb.co/JcFpcQK
 
 # Harry's Designs:
 
-## Hotel Room Floor Plans
+## Hotel Room Design
 
 These are the hotel room floorplans, created by Jaymi and Harry.
 
