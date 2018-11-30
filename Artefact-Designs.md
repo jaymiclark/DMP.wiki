@@ -41,6 +41,13 @@ https://ibb.co/JcFpcQK
 
 # Harry's Designs:
 
+## Hotel Room Floor Plans
+
+These are the hotel room floorplans, created by Jaymi and Harry.
+
+Superior Room
+https://ibb.co/JcFpcQK
+
 # Winson's Designs:
 
 ## Low Fidelity Prototype:
