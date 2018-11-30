@@ -23,3 +23,7 @@ Event Based Mechanics - How the player will interact and participate in the reso
 User Controls - How the player will be able to control their virtual reality avatar using a VR controller.
 
 User Menu & Navigation - How the player moves in-between different locations such as their hotel room and different activities.
+
+Hints & Tutorials - How the player will be instructed on player controls and activity objectives.
+
+Interactable Objects & Additional Features - There will be objects within the scene that can be interacted with, and possible additions for more features.
