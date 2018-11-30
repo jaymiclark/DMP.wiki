@@ -10,9 +10,7 @@ https://docs.google.com/document/d/1jLBmYjyL6SLaJS4X7z38iXSof--_2b4OXfFD_zhvCkw/
 
 # Jaymi's Designs:
 
-## Storyboard:
-
-![](https://ibb.co/bD0hwV)
+## Storyboard: ![](https://ibb.co/bD0hwV)
 
 I've done a more updated storyboard, let me know your thoughts
 
