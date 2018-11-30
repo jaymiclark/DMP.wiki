@@ -30,7 +30,7 @@ https://ibb.co/tx6QTGx
 
 ## Storyboard Draft:
 
-
+https://ibb.co/nqiVVV
 
 # Jaymi's Designs:
 
