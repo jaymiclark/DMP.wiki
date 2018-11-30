@@ -23,3 +23,9 @@ Let me know your thoughts?
 # Harry's Designs:
 
 # Winson's Designs:
+
+## Low Prototype Fidelity:
+
+This is the Water Ski activity prototype:
+
+https://drive.google.com/open?id=1TyuLgtdtgECMmsrZ0qObliYlxhxUgvXm
