@@ -2,7 +2,7 @@
 
 ## Artefact Designs Documentation:
 
-Please upload all of your designs under your specific sub-header in the wiki, as well as uploading your designs to the group documentation for artefact designs.
+Please upload all of your designs under your specific sub-header in this page of the wiki, as well as uploading your designs to the group documentation for artefact designs.
 
 Please copy & paste this document to your artefact designs section of your report:
 
