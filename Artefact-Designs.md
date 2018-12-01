@@ -62,6 +62,11 @@ These are the hotel room floorplans, created by Jaymi and Harry.
 Superior Room
 https://ibb.co/JcFpcQK
 
+## Balcony View
+
+The view from the superior room balcony from a top-down perspective.
+https://ibb.co/4tfPftZ
+
 # Harry's Designs:
 
 ## Pre-production Resort design ideas
