@@ -37,6 +37,9 @@ https://ibb.co/nqiVVV
 ## Asset Drawings:
 https://ibb.co/sJNyK9F
 
+## Asset List:
+https://www.scribd.com/document/394641634/Asset-List
+
 # Jaymi's Designs:
 
 ## Final Storyboard:
