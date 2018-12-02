@@ -19,8 +19,9 @@ Detailing the rooms with alternate models and assets to deviate between the stan
 
 The development team will focus on how the user is able to interact with the game. Therefore, they will design: 
 * How the player moves within a virtual reality environment. 
-* How the player will interact and participate in the resort's activities.
-* How the player will be able to control their virtual reality avatar through the use of a Virtual Reality controller.
+* How the player can interact and participate in the resort's activities.
+* How the player controls their virtual reality avatar through the use of a virtual reality controller.
 * How the player moves in-between different locations such as their hotel room and different activities.
 * How the player will be instructed on player controls and activity based objectives.
 * And how objects within the scene can be interacted with, as well as possible additions for more features.
+During this process, the development team will work closely with the design team to optimise the user experience as well as importing assets from the art team.
