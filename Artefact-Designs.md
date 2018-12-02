@@ -97,14 +97,20 @@ Link to the High Fidelity Prototype:
 
 https://marvelapp.com/4813h9a
 
-Version 1.0: Hotel Room & Navigation Menu Added
+Version 1.0: Hotel Room & Player Menu Added
 
 * You can "walk" around a hotel room.
 * You can "exit" the room.
-* There is a place holder navigation menu.
+* There is a place holder player menu where the player can go to different activities, go through options or exit the game.
 
 Version 1.1: Water Skiing Activity Added
 
-* You can now access the water skiing activity
-* The player can "walk" towards the dock and hop on a water ski
+* You can now access the water skiing activity.
+* The player can "walk" towards the dock and hop on a water ski.
 * The player is then locked into a water ski ride animation, until they decide to return back to the dock.
+
+Version 1.2: Options Menu Added
+
+* The options menu is now accessible from the player menu.
+* The player can adjust both the music and sound effects volume through a slider.
+* The player can select their preferred room type.
