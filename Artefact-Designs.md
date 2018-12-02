@@ -103,7 +103,7 @@ Version 1.0: Hotel Room & Navigation Menu Added
 * You can "exit" the room.
 * There is a place holder navigation menu.
 
-Version 2.0: Water Skiing Activity Added
+Version 1.1: Water Skiing Activity Added
 
 * You can now access the water skiing activity
 * The player can "walk" towards the dock and hop on a water ski
