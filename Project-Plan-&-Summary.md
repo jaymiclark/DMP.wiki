@@ -26,4 +26,4 @@ The development team will focus on how the user is able to interact with the gam
 * How the player will be instructed on player controls and activity based objectives.
 * And how objects within the scene can be interacted with, as well as possible additions for more features.
 
-During this process, the development team will work closely with the design team to optimise the user experience as well as importing assets from the art team.
+During this process, the development team will work closely with the design team to optimise the user experience as well as importing assets from the art team to improve upon the visual quality of the product.
