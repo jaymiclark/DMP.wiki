@@ -84,6 +84,7 @@ Superior Room
 https://ibb.co/JcFpcQK
 
 Standard Room
+https://ibb.co/93T5zL9
 
 ## Weather VR UI 
 - displaying current weather information when the user views outside of the resort. In a transparent form so that the user can still see behind the image with the weather icon becoming distracting. 
