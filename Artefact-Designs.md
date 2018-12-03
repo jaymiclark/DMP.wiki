@@ -80,8 +80,26 @@ https://docs.google.com/document/d/1B8-AjPkqQtb5WUXYX7WRgy453gMrNVyKbwFoM_9K0aY/
 
 These are the hotel room floorplans, created by Jaymi and Harry.
 
-Superior Room
+Superior Room 
 https://ibb.co/JcFpcQK
+
+Standard Room
+
+Weather VR UI - displaying current weather information when the user views outside of the resort.
+https://ibb.co/7yYGrdQ
+
+Sketch models of activities that the user can interactive with to find information.
+
+Chessboard: https://ibb.co/r4T8kHK
+Beachball: https://ibb.co/ncmxvVH
+Table tennis : https://ibb.co/r4T8kHK
+Restaurant : https://ibb.co/xLtxWg5
+
+
+
+
+
+
 
 # Winson's Designs:
 
