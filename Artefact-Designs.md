@@ -85,14 +85,19 @@ https://ibb.co/JcFpcQK
 
 Standard Room
 
-Weather VR UI - displaying current weather information when the user views outside of the resort.
+## Weather VR UI 
+- displaying current weather information when the user views outside of the resort.
 https://ibb.co/7yYGrdQ
 
-Sketch models of activities that the user can interactive with to find information.
+## Sketch models 
+Activities that the user can interactive with to find information.
 
 Chessboard: https://ibb.co/r4T8kHK
+
 Beachball: https://ibb.co/ncmxvVH
+
 Table tennis : https://ibb.co/r4T8kHK
+
 Restaurant : https://ibb.co/xLtxWg5
 
 
