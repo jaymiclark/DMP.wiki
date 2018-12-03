@@ -86,7 +86,7 @@ https://ibb.co/JcFpcQK
 Standard Room
 
 ## Weather VR UI 
-- displaying current weather information when the user views outside of the resort.
+- displaying current weather information when the user views outside of the resort. In a transparent form so that the user can still see behind the image with the weather icon becoming distracting. 
 https://ibb.co/7yYGrdQ
 
 ## Sketch models 
@@ -99,6 +99,10 @@ Beachball: https://ibb.co/ncmxvVH
 Table tennis : https://ibb.co/r4T8kHK
 
 Restaurant : https://ibb.co/xLtxWg5
+
+## Low Fidelity UI Menu Navigation 
+https://marvelapp.com/3j48fj4
+
 
 
 
