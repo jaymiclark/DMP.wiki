@@ -1,8 +1,8 @@
 # User Requirements
 
-As a group we have compiled a set of user requirements. 
+As a group, we have compiled a set of user requirements. 
 
-In our individual reports, we will also create a specification based on our respected roles. For an example a specification for design, engineering and art.
+In our reports, we will also create a specification based on our respected roles. For example a specification for design, engineering and art.
 
 Link to the Group User Requirements:
 
@@ -23,3 +23,6 @@ A document detailing the type of hardware and software that are going to be used
 -_Harry_
 
 https://drive.google.com/open?id=10LxNhgkQVCFOWbsDCPy0Km8Gb6su_maS
+
+# Designer User Requirements 
+https://docs.google.com/document/d/1__cif2UGgXwfhN_b05C-kaCoCqdY2xK_mvoPVCmR-3M/edit?usp=sharing
