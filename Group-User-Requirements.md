@@ -21,8 +21,7 @@ https://docs.google.com/document/d/170jAhsQ4lN4I0LE12yIaXHdjE7WFJNETOuVc3GzSacU/
 A document detailing the type of hardware and software that are going to be used in the production of the artefact.
 
 -_Harry_
-
-https://drive.google.com/open?id=10LxNhgkQVCFOWbsDCPy0Km8Gb6su_maS
+https://docs.google.com/document/d/1HgL9HYWa9TiIhPVFNCTw0_VLDppn6WizoNXtF9u6gGA/edit?usp=sharing
 
 # Designer User Requirements 
 https://docs.google.com/document/d/1__cif2UGgXwfhN_b05C-kaCoCqdY2xK_mvoPVCmR-3M/edit?usp=sharing
