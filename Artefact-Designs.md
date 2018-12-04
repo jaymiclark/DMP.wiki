@@ -97,7 +97,7 @@ Chessboard: https://ibb.co/r4T8kHK
 
 Beachball: https://ibb.co/ncmxvVH
 
-Table tennis : https://ibb.co/r4T8kHK
+Table tennis : https://ibb.co/6nJQQxd
 
 Restaurant : https://ibb.co/xLtxWg5
 
