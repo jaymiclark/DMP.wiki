@@ -13,6 +13,7 @@ The contributions page will detail all of the individual contributions made towa
 # Aaron:
 
 ## Sprint 1:
+Table: https://ibb.co/89Gt2Xp - Untextured
 
 ## Sprint 2:
 
