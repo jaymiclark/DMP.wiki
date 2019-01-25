@@ -4,7 +4,7 @@ The contributions page will detail all of the individual contributions made towa
 
 ## Sprint 1:
 AirCon
-https://drive.google.com/file/d/1eEPSXHiRrUmVtbUnlnH1sdLar9N4cRQO/view?usp=sharing
+#https://drive.google.com/file/d/1eEPSXHiRrUmVtbUnlnH1sdLar9N4cRQO/view?usp=sharing
 
 Bedside Lamps
 https://drive.google.com/file/d/1P_BQAv5tea7ANG74S-NEU4KD6aAoCial/view?usp=sharing
