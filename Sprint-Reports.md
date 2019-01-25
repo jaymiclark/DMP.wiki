@@ -8,16 +8,20 @@ https://docs.google.com/document/d/1UnUITPCxoIt9dGSfHMocJIHc7e2DkhN9ohrHRiwn2C4/
 * Dates: 18/01/2019 - 25/01/2019
 * Scrum Master: Harry
 
-##Tasks set for the Sprint (Sprint Backlog):
+## Tasks set for the Sprint (Sprint Backlog):
 
 Aaron: Begin and complete standard and luxury lodgings.
 Winson: Add in virtual reality controls.
-Winson: Program a location changing script.
-Winson: Create the Unity project folder.
-Harry & Jaymi:  Environment design plans.
-Harry & Jaymi: Hotel Room floor plan designs. 
 
-##Sprint Review - Report on what has been done and how:
+Winson: Program a location changing script.
+
+Winson: Create the Unity project folder.
+
+Harry & Jaymi:  Environment design plans.
+
+Harry & Jaymi: Hotel Room floor plan designs.
+
+## Sprint Review - Report on what has been done and how:
 
 Winson: Created a 3D model door with textures. This was created through 3dsMax. Exported as an FBX file, which can be used in Unity.
 Unity is set up for VR compatibility. 
@@ -36,15 +40,19 @@ Harry: 3D designs of twin beds, have been illustrated. With links of material th
 * Dates: 01/02/2019 - 08/02/2019
 * Scrum Master: Jaymi
 
-##Tasks set for the Sprint (Sprint Backlog):
+## Tasks set for the Sprint (Sprint Backlog):
 
 Harry & Jaymi: Finished room designs
+
 Jaymi: Create interactive brochure
+
 Harry & Jaymi: Work on UI designs
+
 Aaron: Begin and modelling room assets
+
 Winson: Begin Jet Ski Activity event system
 
-##Sprint Review - Report on what has been done and how:
+## Sprint Review - Report on what has been done and how:
 
 
 # Sprint Report 3:
