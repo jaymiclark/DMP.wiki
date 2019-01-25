@@ -12,7 +12,7 @@ https://docs.google.com/document/d/1UnUITPCxoIt9dGSfHMocJIHc7e2DkhN9ohrHRiwn2C4/
 
 * Sprint: 2
 * Dates: 01/02/2019 - 08/02/2019
-* Scrum Master: TO BE DECIDED
+* Scrum Master: Jaymi
 
 # Sprint Report 3:
 
