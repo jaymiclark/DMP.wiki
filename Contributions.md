@@ -3,7 +3,26 @@ The contributions page will detail all of the individual contributions made towa
 # Jaymi:
 
 ## Sprint 1:
+AirCon
 https://drive.google.com/file/d/1eEPSXHiRrUmVtbUnlnH1sdLar9N4cRQO/view?usp=sharing
+
+Bedside Lamps
+https://drive.google.com/file/d/1P_BQAv5tea7ANG74S-NEU4KD6aAoCial/view?usp=sharing
+
+Desk/Mini-Fridge
+https://drive.google.com/file/d/1PqYprEBr2zEEyD2iVif2e3t5KZsvf0WP/view?usp=sharing
+
+Desk Chair
+https://drive.google.com/file/d/1OQJnvvvpUf6po9-81EtShBTOxotieK63/view?usp=sharing
+
+Flat-screen TV
+https://drive.google.com/file/d/1fGKXMWFrEpW1bMTQw4xxKCkmikgpiEjY/view?usp=sharing
+
+Bedside Table
+https://drive.google.com/file/d/14I05Nn750UpDRKRQHl-_M8pfiCXveiAb/view?usp=sharing
+
+Superior Bed
+https://drive.google.com/file/d/1FQMQop_2VHN6pxnMIwTrPeObu_idBIOl/view?usp=sharing
 
 ## Sprint 2:
 
