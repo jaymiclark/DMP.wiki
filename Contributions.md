@@ -24,6 +24,27 @@ https://drive.google.com/file/d/14I05Nn750UpDRKRQHl-_M8pfiCXveiAb/view?usp=shari
 Superior Bed
 https://drive.google.com/file/d/1FQMQop_2VHN6pxnMIwTrPeObu_idBIOl/view?usp=sharing
 
+Tea and Coffee Set
+https://drive.google.com/file/d/15NEl9kfxUhw8p_ejOQRIG9BwHyEv5ri4/view?usp=sharing
+
+Abstract Canvas
+https://drive.google.com/file/d/14AW7R1v1OgR5sWmFZLW8_C0CjNDq6XD_/view?usp=sharing
+
+Rug
+https://drive.google.com/file/d/1j_HPyGl0GNNddjkiwKnJ7XfidU7caKyU/view?usp=sharing
+
+Plant
+https://drive.google.com/file/d/1hY6jDtsepPr_Um2nySo_Wbo7MezW3l6h/view?usp=sharing
+
+Safe
+https://drive.google.com/file/d/1IZ5JN1dEG_7qvLF_rCFZHu1ievzCXAzB/view?usp=sharing
+
+Wardrobe
+https://drive.google.com/file/d/15zaGBpvcCZNA5WicQCp75WFqTHFBDIjP/view?usp=sharing
+
+Mirror
+https://drive.google.com/file/d/1R-UyrC0l5kD68ArIMBkGpL7RwNtTl6Rc/view?usp=sharing
+
 ## Sprint 2:
 
 ## Sprint 3:
