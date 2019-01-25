@@ -44,6 +44,7 @@ Table: https://ibb.co/89Gt2Xp - Untextured
 # Harry:
 
 ## Sprint 1:
+Twin bed design for standard room: https://drive.google.com/file/d/1ZMaspQjhYO1E_aTRljAsIdSQLjJGtvVn/view?usp=drivesdk
 
 ## Sprint 2:
 
