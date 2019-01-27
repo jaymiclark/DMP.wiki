@@ -44,11 +44,13 @@ Harry: 3D designs of twin beds, have been illustrated. With links of material th
 
 Harry & Jaymi: Finished room designs
 
+Harry: Begin UI designs
+
 Jaymi: Create interactive brochure
 
 Harry & Jaymi: Work on UI designs
 
-Aaron: Begin and modelling room assets
+Aaron: Begin modelling room assets
 
 Winson: Begin Jet Ski Activity event system
 
