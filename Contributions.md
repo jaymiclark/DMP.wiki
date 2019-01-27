@@ -46,6 +46,17 @@ Mirror
 https://drive.google.com/file/d/1R-UyrC0l5kD68ArIMBkGpL7RwNtTl6Rc/view?usp=sharing
 
 ## Sprint 2:
+Bathroom door
+https://drive.google.com/file/d/1GQiqXNXvD0LdzMSPKsdBc9MyeGV9_73v/view?usp=sharing
+
+Bathroom sink
+https://drive.google.com/file/d/1CMfSrfc0jmAqxB4V-HFuzxU5Aln_DsP0/view?usp=sharing
+
+Bath/shower
+https://drive.google.com/file/d/1N-H8NhkBA5NvJtfyTl2GWY6IgeAZYdMR/view?usp=sharing
+
+Toilet
+https://drive.google.com/file/d/1imQrijXquzXzPj2sws-RcN4dhaRF0XRn/view?usp=sharing
 
 ## Sprint 3:
 
