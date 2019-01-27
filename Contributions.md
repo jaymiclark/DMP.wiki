@@ -58,6 +58,15 @@ https://drive.google.com/file/d/1N-H8NhkBA5NvJtfyTl2GWY6IgeAZYdMR/view?usp=shari
 Toilet
 https://drive.google.com/file/d/1imQrijXquzXzPj2sws-RcN4dhaRF0XRn/view?usp=sharing
 
+Balcony Doors
+https://drive.google.com/file/d/1SNM5cZzmBbf3EEoHbT6QjS8R7oiUizCY/view?usp=sharing
+
+Balcony View
+https://drive.google.com/file/d/1XuPvqVDXXxRx-zO6rnfaZYs3LB1SNbHu/view?usp=sharing
+
+Pool Bar
+https://drive.google.com/file/d/1y8kbw17Mu8o0Tv2Bvxq9hOm1TCwjfGbE/view?usp=sharing
+
 ## Sprint 3:
 
 ## Sprint 4:
