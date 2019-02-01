@@ -48,8 +48,6 @@ Harry: Begin UI designs
 
 Jaymi: Create interactive brochure
 
-Harry & Jaymi: Work on UI designs
-
 Aaron: Begin modelling room assets
 
 Winson: Begin Jet Ski Activity event system
