@@ -176,7 +176,7 @@ Window lock
 https://drive.google.com/file/d/1w51FTwiopmoF_lGTcAlDCAgbub7k8V24/view?usp=drivesdk
 
 
-Table and chairs - restuant 
+Table and chairs - restaurant  
 https://drive.google.com/file/d/1iIircopQV9121eFnKouyCYg7bfLhFm6g/view?usp=drivesdk
 
 
