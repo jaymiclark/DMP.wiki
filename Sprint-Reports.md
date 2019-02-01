@@ -56,6 +56,7 @@ Winson: Begin Jet Ski Activity event system
 
 Jaymi: 3D designs of bathroom door, bathroom sink, bath/shower, toilet, balcony doors, balcony view and pool bar have been completed. All designs for superior room have now been completed and uploaded to the contributions page for Aaron to use for modelling.
 
+Aaron: 
 
 # Sprint Report 3:
 
