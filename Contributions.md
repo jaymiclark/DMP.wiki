@@ -90,50 +90,96 @@ Twin bed design for standard room: https://drive.google.com/file/d/1ZMaspQjhYO1E
 ## Sprint 2:
 Toilet- standard room
 https://drive.google.com/file/d/1Ac6qKIbXdn2LP4wHQgaoZdsq6sGivaLJ/view?usp=drivesdk
+
+
 Tv design - standard room
 https://drive.google.com/file/d/1sWRBeUeA938aFmIVTmEjJNa4Eo83PHTP/view?usp=drivesdk
+
+
 Shower curtain - standard room 
 https://drive.google.com/file/d/1bsCLgZDt5AWPRYT1-JAs6DmV3XIKfbST/view?usp=drivesdk
+
+
 Shower flooring - standard room 
 https://drive.google.com/file/d/1s8YgYrCK19R11D44_tovOD83zDu40KG2/view?usp=drivesdk
+
+
 Single bed x2 - standard room
 https://drive.google.com/file/d/1PY8_7ENh9YXzVQqL9vejA5MOGrgzYOPe/view?usp=drivesdk
+
+
 Shower head - standard room
 https://drive.google.com/file/d/1gXi8_uDhOYbjdMCPSstk1Env_Jlu4JE-/view?usp=drivesdk
+
+
 Bedside table - standard room
 https://drive.google.com/file/d/1mLe8_QrFfAJzzcVFstzd5xjZWDBohes6/view?usp=drivesdk
+
+
 Tv table - standard room
 https://drive.google.com/file/d/19Fluv-XSHcFzy7KJeYKT44MWFsDfsmPC/view?usp=drivesdk
+
+
 Air con - standard room 
 https://drive.google.com/file/d/1bjxoe7Uk6lsf-n2BsQimJVy_w7xQNusn/view?usp=drivesdk
+
+
 Kettle - standard room 
 https://drive.google.com/file/d/12-acIKPFTcrqvSjQaAlIZfMlu-jtLaA9/view?usp=drivesdk
+
+
 Mugs - standard room 
 https://drive.google.com/file/d/1vEjw9MP3Nl0cZw2T8HPMCx2NIpYesDNL/view?usp=drivesdk
+
+
 Lights - standard room 
 https://drive.google.com/file/d/10KOcqHT9nF8ZAp1fdYIcW3IXV-BcQ9Am/view?usp=drivesdk
+
+
 Tap and sink - standard room 
 https://drive.google.com/file/d/1baBifclMsG-pVQRpgPGLxqSDLypCgoYb/view?usp=drivesdk
+
+
 Restaurant bar 
 https://drive.google.com/file/d/1wIxQgPCyayRLR2GlxC3Gyu7QJyc3Ug9s/view?usp=drivesdk
+
+
 Table - standard room 
 https://drive.google.com/file/d/1TxlTJv9Ss6g4MaxSH7u3sa0T32ZylHor/view?usp=drivesdk
+
+
 Restaurant center piece 
 https://drive.google.com/file/d/1OJILUGuH9HvytSK_9Zv-B39s3JNkZZpY/view?usp=drivesdk
+
+
 Beach ball 
 https://drive.google.com/file/d/1fRzESL2IZyCS8DhSGWqzy9L-bmYtWH8o/view?usp=drivesdk
+
+
 Weather UI 
 https://drive.google.com/file/d/1-yyXrAPjMfd_DnbV3hlCrf_pKHWJrgH3/view?usp=drivesdk
+
+
 Table tennis 🏓 
 https://drive.google.com/file/d/1Ka_hJFW6bLxbJZfI1mXODmihPItzx1ye/view?usp=drivesdk
+
+
 Chess board 
 https://drive.google.com/file/d/1tzkPuDVv-2wCEROHbQYoQ5yYVzTBQFvx/view?usp=drivesdk
+
+
 Window and curtains - standard room
 https://drive.google.com/file/d/12ijVs0JjSvQ9ZQhtIIwj496fWog2FBW_/view?usp=drivesdk
+
+
 Window lock 
 https://drive.google.com/file/d/1w51FTwiopmoF_lGTcAlDCAgbub7k8V24/view?usp=drivesdk
+
+
 Table and chairs - restuant 
 https://drive.google.com/file/d/1iIircopQV9121eFnKouyCYg7bfLhFm6g/view?usp=drivesdk
+
+
 Restaurant plan 
 https://drive.google.com/file/d/1As6E3_jbZ1tL8r0Ww1QcyeBfejEx5qWu/view?usp=drivesdk
 
