@@ -67,6 +67,9 @@ https://drive.google.com/file/d/1XuPvqVDXXxRx-zO6rnfaZYs3LB1SNbHu/view?usp=shari
 Pool Bar
 https://drive.google.com/file/d/1y8kbw17Mu8o0Tv2Bvxq9hOm1TCwjfGbE/view?usp=sharing
 
+"Coming Soon" Brochure
+https://drive.google.com/file/d/1Re8lSxualUUSQwuqWFOtOAjaylMekPle/view?usp=sharing
+
 ## Sprint 3:
 
 ## Sprint 4:
