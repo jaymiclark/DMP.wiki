@@ -85,7 +85,7 @@ Table: https://ibb.co/89Gt2Xp - Untextured
 
 ## Sprint 4:
 
-# Harry:
+# Harry
 
 ## Sprint 1:
 Twin bed design for standard room: https://drive.google.com/file/d/1ZMaspQjhYO1E_aTRljAsIdSQLjJGtvVn/view?usp=drivesdk
@@ -200,13 +200,14 @@ Back
 https://drive.google.com/file/d/1kGm4oDU_mUMUxbH9fzXQiT5Ys3sRUWim/view?usp=drivesdk
 
 
-
-
-
-
-
-
 ## Sprint 3:
+
+Whamzy UI + Logo watermark  
+https://drive.google.com/file/d/1JaJD0liTYnKVJKOfj5-6dUQx1OGKiuT0/view?usp=drivesdk
+
+Whamzy font
+https://drive.google.com/file/d/13ttczvMt-F3JQzSV1BoG0OQbflfZZCgz/view?usp=drivesdk
+
 
 ## Sprint 4:
 
