@@ -54,9 +54,14 @@ Winson: Begin Jet Ski Activity event system
 
 ## Sprint Review - Report on what has been done and how:
 
-Jaymi: 3D designs of bathroom door, bathroom sink, bath/shower, toilet, balcony doors, balcony view and pool bar have been completed. All designs for superior room have now been completed and uploaded to the contributions page for Aaron to use for modelling.
+Jaymi: 3D designs of bathroom door, bathroom sink, bath/shower, toilet, balcony doors, balcony view and pool bar have been completed. All designs for superior room have now been completed and uploaded to the contributions page for Aaron to use for modelling. Beta version of the brochure navigation system has also been uploaded.
 
-Aaron: 
+Aaron: Finished modelling superior room and has passed file over to Winson to import into Unity. 
+
+Winson: Finished creating Jet Ski activity in Unity, event system still needs testing for bugs.
+
+Harry: Designs of standard room are completed and uploaded to the contributions page. UI designs are also complete showing the room selections and main menu. 
+
 
 # Sprint Report 3:
 
