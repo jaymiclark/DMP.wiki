@@ -206,7 +206,10 @@ Whamzy UI + Logo watermark
 https://drive.google.com/file/d/1JaJD0liTYnKVJKOfj5-6dUQx1OGKiuT0/view?usp=drivesdk
 
 Whamzy font
-https://drive.google.com/file/d/13ttczvMt-F3JQzSV1BoG0OQbflfZZCgz/view?usp=drivesdk
+https://drive.google.com/file/d/13ttczvMt-F3JQzSV1BoG0OQbflfZZCgz/view?usp=drivesd
+
+Info pop up Ui
+https://drive.google.com/file/d/1FP_nrC-2cXdkTgmFHLi3PYmqtMnakYkN/view?usp=drivesdk
 
 
 ## Sprint 4:
