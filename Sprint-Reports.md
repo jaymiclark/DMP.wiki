@@ -69,8 +69,16 @@ Harry: Designs of standard room are completed and uploaded to the contributions 
 * Dates: 15/02/2019 - 22/02/2019
 * Scrum Master: Winson
 
+## Tasks set for the Sprint (Sprint Backlog):
+
+## Sprint Review - Report on what has been done and how:
+
 # Sprint Report 4:
 
 * Sprint: 4
 * Dates: 01/03/2019 - 08/03/2019
 * Scrum Master: Aaron
+
+## Tasks set for the Sprint (Sprint Backlog):
+
+## Sprint Review - Report on what has been done and how:
