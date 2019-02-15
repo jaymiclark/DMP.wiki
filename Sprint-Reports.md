@@ -1,7 +1,3 @@
-This is the link to the sprint report document:
-
-https://docs.google.com/document/d/1UnUITPCxoIt9dGSfHMocJIHc7e2DkhN9ohrHRiwn2C4/edit#
-
 # Sprint Report 1:
 
 * Sprint: 1
@@ -70,6 +66,8 @@ Harry: Designs of standard room are completed and uploaded to the contributions 
 * Scrum Master: Winson
 
 ## Tasks set for the Sprint (Sprint Backlog):
+
+Harry: Gather video clips
 
 ## Sprint Review - Report on what has been done and how:
 
