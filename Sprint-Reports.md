@@ -67,7 +67,11 @@ Harry: Designs of standard room are completed and uploaded to the contributions 
 
 ## Tasks set for the Sprint (Sprint Backlog):
 
-Harry: Gather video clips
+Harry: Creating the video for the beta test.
+
+Jaymi: Creating the designs for the leaflet & UI Designs.
+
+Aaron: Creating models for the standard hotel room.
 
 ## Sprint Review - Report on what has been done and how:
 
