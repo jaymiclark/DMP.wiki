@@ -75,6 +75,10 @@ Aaron: Creating models for the standard hotel room.
 
 ## Sprint Review - Report on what has been done and how:
 
+Aaron:
+
+* Hotel Room missing geometry bug fixed.
+
 # Sprint Report 4:
 
 * Sprint: 4
