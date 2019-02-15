@@ -67,10 +67,10 @@ Harry: Designs of standard room are completed and uploaded to the contributions 
 
 * Sprint: 3
 * Dates: 15/02/2019 - 22/02/2019
-* Scrum Master: TO BE DECIDED
+* Scrum Master: Winson
 
 # Sprint Report 4:
 
 * Sprint: 4
 * Dates: 01/03/2019 - 08/03/2019
-* Scrum Master: TO BE DECIDED
+* Scrum Master: Aaron
