@@ -79,6 +79,11 @@ Aaron:
 
 * Hotel Room missing geometry bug fixed.
 
+Winson:
+
+* Created a Billiards Table Model for the Billiards Activity.
+* Created 15 new textures for each Billiard Ball. 
+
 # Sprint Report 4:
 
 * Sprint: 4
