@@ -81,8 +81,11 @@ Aaron:
 
 Winson:
 
+* Luxury Hotel Room Update - Added new ceiling lights & added a Skybox so when you look outside the balcony there is a city.
+* Jet Ski Activity Update - Expanded the water area & added a Skybox which makes the sky look more interesting. 
 * Created a Billiards Table Model for the Billiards Activity.
-* Created 15 new textures for each Billiard Ball. 
+* Created 15 new textures for each Billiard Ball.
+* Billiards Activity Created. 
 
 # Sprint Report 4:
 
