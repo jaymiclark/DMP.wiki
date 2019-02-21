@@ -54,7 +54,7 @@ Jaymi: 3D designs of bathroom door, bathroom sink, bath/shower, toilet, balcony 
 
 Aaron: Finished modelling superior room and has passed file over to Winson to import into Unity. 
 
-Winson: Finished creating Jet Ski activity in Unity, event system still needs testing for bugs.
+Winson: Finished creating Jet Ski activity in Unity, event system still needs testing for bugs. Applied textures to the whole hotel room. Added Lights to the table lamp. Patched missing walls & ceiling from importing models over to Unity.
 
 Harry: Designs of standard room are completed and uploaded to the contributions page. UI designs are also complete showing the room selections and main menu. 
 
@@ -72,6 +72,8 @@ Harry: Creating the video for the beta test.
 Jaymi: Creating the designs for the leaflet & UI Designs.
 
 Aaron: Creating models for the standard hotel room.
+
+Winson: Add Skyboxes to each scene. Fix the Jet Ski event so that the player can move around in the scene. Create the billiards activity.
 
 ## Sprint Review - Report on what has been done and how:
 
