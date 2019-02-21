@@ -223,6 +223,8 @@ https://drive.google.com/file/d/1FP_nrC-2cXdkTgmFHLi3PYmqtMnakYkN/view?usp=drive
 
 ## Sprint 3:
 
+* Create Billiards Cue Ball Textures & Models.
 
+![billards_ball_1_texture](https://user-images.githubusercontent.com/44090683/53209186-999cd380-3631-11e9-8fa9-3f9d97bcc1c1.png)
 
 ## Sprint 4:
