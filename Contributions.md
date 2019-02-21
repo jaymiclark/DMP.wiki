@@ -219,6 +219,11 @@ https://drive.google.com/file/d/1FP_nrC-2cXdkTgmFHLi3PYmqtMnakYkN/view?usp=drive
 
 ## Sprint 1:
 
+* Unity Project set up for Hotel Resort VR.
+
+_Test Scene_
+![contribution 1](https://user-images.githubusercontent.com/44090683/53209579-d1584b00-3632-11e9-8733-43f4695aebf8.png)
+
 ## Sprint 2:
 
 ## Sprint 3:
