@@ -90,6 +90,9 @@ Winson:
 * Textured and imported the models
 * The Essential tools for the Billiards Activity has been created. 
 
+Harry:
+*Beta video is finished. 
+
 # Sprint Report 4:
 
 * Sprint: 4
