@@ -226,6 +226,17 @@ _Test Scene_
 
 ## Sprint 2:
 
+* Created prototype Jet Ski Model, Sea Dock Model, the water, all with textures applied to them.
+
+_Jet Ski Activity_
+![contribution 2](https://user-images.githubusercontent.com/44090683/53209940-1af56580-3634-11e9-9689-f335c613a26e.png)
+
+* Imported Aaron's Luxury Hotel Room Models.
+* Fixed the parts that went missing during the import of the hotel room to Unity. 
+
+_Luxury Hotel Room_
+![contribution 3](https://user-images.githubusercontent.com/44090683/53210139-b2f34f00-3634-11e9-9057-e0ec8d068da7.png)
+
 ## Sprint 3:
 
 * Create Billiards Cue Ball Textures & Models.
@@ -259,5 +270,12 @@ _Test Scene_
 ![billards_ball_14_texture](https://user-images.githubusercontent.com/44090683/53209405-48411400-3632-11e9-91b3-6583db614fd1.png)
 
 ![billards_ball_15_texture](https://user-images.githubusercontent.com/44090683/53209411-4f682200-3632-11e9-9f5f-00f7d08bc9a4.png)
+
+* Added Ceiling Lamps & a night time city themed skybox to the luxury hotel room.
+
+* Created all of the Billiards models which includes: the table, cue stick, and cue balls. Created custom textures for all cue balls.
+
+_Billiards Set_
+![contribution 5](https://user-images.githubusercontent.com/44090683/53210381-7d9b3100-3635-11e9-8505-6dc30f7366a2.png)
 
 ## Sprint 4:
