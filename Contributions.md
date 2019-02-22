@@ -273,9 +273,17 @@ _Luxury Hotel Room_
 
 * Added Ceiling Lamps & a night time city themed skybox to the luxury hotel room.
 
+_Night Time City Skybox_
+![contribution 6](https://user-images.githubusercontent.com/44090683/53210485-eedae400-3635-11e9-88fa-67d4b281e237.png)
+
 * Created all of the Billiards models which includes: the table, cue stick, and cue balls. Created custom textures for all cue balls.
 
 _Billiards Set_
 ![contribution 5](https://user-images.githubusercontent.com/44090683/53210381-7d9b3100-3635-11e9-8505-6dc30f7366a2.png)
+
+* Added a sunset skybox to the Jet Ski Activity area.
+
+_JetSki Activity Skybox_
+![contribution 4](https://user-images.githubusercontent.com/44090683/53210566-306b8f00-3636-11e9-8a9e-aea91d4d7158.png)
 
 ## Sprint 4:
