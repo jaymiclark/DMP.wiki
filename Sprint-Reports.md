@@ -1,3 +1,5 @@
+**#INDIVIDUAL CONTRIBUTIONS CAN BE FOUND HERE: https://github.com/jaymiclark/DMP/wiki/Contributions**
+
 # Sprint Report 1:
 
 * Sprint: 1
