@@ -105,7 +105,7 @@ Harry:
 Aaron: Having all of the final features for all of the models for the various rooms as well as implementing the 'Pub Environment' with textures applied and imported into unity for the development team to fully implement.
 Ping Pong table to also be completed and sent to Winson for the Ping Pong activity.
 
-Winson: Prototype of ping pong activity to be implemented with final model of ping pong table to be completed by Aaron and implementing all final assets from other teams. 
+Winson: Prototype of ping pong activity to be implemented with final model of ping pong table to be completed by Aaron and implementing all final assets from other teams. Also doing white box testing.
 
 Harry: Finalizing UI elements and getting them ready for full implementation into Unity.
 
@@ -120,4 +120,4 @@ Harry: UI completed and implemented into Unity.
 
 Jaymi: Completed new version of the superior room to open more options for what to use for the final version of the VR experience. 
 
-Winson: Ping Pong activity implemented with ping pong model. 
+Winson: Ping Pong activity implemented with ping pong model and completed white box testing for VR. 
