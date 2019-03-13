@@ -75,7 +75,7 @@ Jaymi: Creating the designs for the leaflet & UI Designs.
 
 Aaron: Creating models for the standard hotel room.
 
-Winson: Add Skyboxes to each scene. Fix the Jet Ski event so that the player can move around in the scene. Create the billiards activity.
+Winson: Add Skyboxes to each scene. Create the billiards activity.
 
 ## Sprint Review - Report on what has been done and how:
 
@@ -102,5 +102,22 @@ Harry:
 * Scrum Master: Aaron
 
 ## Tasks set for the Sprint (Sprint Backlog):
+Aaron: Having all of the final features for all of the models for the various rooms as well as implementing the 'Pub Environment' with textures applied and imported into unity for the development team to fully implement.
+Ping Pong table to also be completed and sent to Winson for the Ping Pong activity.
+
+Winson: Prototype of ping pong activity to be implemented with final model of ping pong table to be completed by Aaron and implementing all final assets from other teams. 
+
+Harry: Finalizing UI elements and getting them ready for full implementation into Unity.
+
+Jaymi: Complete new version of the superior room and apply textures.Complete final version of brochure and implement into Unity.
+
 
 ## Sprint Review - Report on what has been done and how:
+
+Aaron: Models were fully realized with all minor changes applied and exported to Unity with all additions made to the environments.  
+
+Harry: UI completed and implemented into Unity. 
+
+Jaymi: Completed new version of the superior room to open more options for what to use for the final version of the VR experience. 
+
+Winson: Ping Pong activity implemented with ping pong model. 
