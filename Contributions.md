@@ -98,13 +98,52 @@ Final Navigation Brochure
 <img width="739" alt="bROCHURE 3d" src="https://user-images.githubusercontent.com/36270302/54373262-d9753a80-4674-11e9-80c9-18b126b9345e.PNG">
 
 # Aaron:
-
+*All Textures shown in sprint 1-3 are placeholder and were further improved and modified when they were imported to Unity.
 ## Sprint 1:
-Table: https://ibb.co/89Gt2Xp - Untextured
+Table:
+![Table](https://user-images.githubusercontent.com/44090755/54392958-d55f1200-46a0-11e9-8d50-32fbfa247119.png)
+
+![Room_Layout](https://user-images.githubusercontent.com/44090755/54392856-8b762c00-46a0-11e9-8908-1553ef1f1f71.png)
+
+
+
+
 
 ## Sprint 2:
+Sink & Taps:
+![Sink&Taps](https://user-images.githubusercontent.com/44090755/54393069-266f0600-46a1-11e9-87fb-6d6413a4dd04.png)
+Taps:
+![Taps](https://user-images.githubusercontent.com/44090755/54393129-53231d80-46a1-11e9-8363-932c6ba088d2.png)
+Toilet:
+![Toilet](https://user-images.githubusercontent.com/44090755/54393902-4a334b80-46a3-11e9-97c7-b25b9ac6cc52.png)
+Bath:
+![Bath](https://user-images.githubusercontent.com/44090755/54394053-aeeea600-46a3-11e9-95c8-f6f92019de12.png)
+Bed Side Lamp:
+![Light](https://user-images.githubusercontent.com/44090755/54394119-db0a2700-46a3-11e9-9f9f-ec0986fbb0a0.png)
+Bedside Table:
+![Bedside Table](https://user-images.githubusercontent.com/44090755/54394417-b6627f00-46a4-11e9-8c07-1d8bbfc35410.png)
+Chair:
+![Chair](https://user-images.githubusercontent.com/44090755/54394485-e0b43c80-46a4-11e9-8c6e-02c226efb942.png)
+Bed:
+![BedFrame](https://user-images.githubusercontent.com/44090755/54394667-78198f80-46a5-11e9-8b73-37f0d1b23258.png)
+TV:
+![TV](https://user-images.githubusercontent.com/44090755/54394612-4f919580-46a5-11e9-9699-002af5853799.png)
 
 ## Sprint 3:
+Standard Sink + Mirror and Glass (mirror and glass were added to previous sink in last sprint)
+![S_Sink](https://user-images.githubusercontent.com/44090755/54394715-94b5c780-46a5-11e9-930c-2abe1edb3e45.png)
+Dressing Table:
+![DressingTable](https://user-images.githubusercontent.com/44090755/54394764-ba42d100-46a5-11e9-9685-350521ba36b0.png)
+Bean Bag:
+![BeanBag](https://user-images.githubusercontent.com/44090755/54394818-de9ead80-46a5-11e9-8e21-d25f0872ae8d.png)
+Bedroom Carpet:
+![Carpet](https://user-images.githubusercontent.com/44090755/54394867-09890180-46a6-11e9-8b1e-9d903f67bb3f.png)
+Bath Mat:
+![Bath_Mat](https://user-images.githubusercontent.com/44090755/54394909-28879380-46a6-11e9-8276-9b9d9f25fda5.png)
+Ceiling Light:
+![Ceiling Light](https://user-images.githubusercontent.com/44090755/54395179-004c6480-46a7-11e9-81d4-282c37b69c04.png)
+
+
 
 ## Sprint 4:
 
