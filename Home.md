@@ -12,7 +12,7 @@ https://docs.google.com/spreadsheets/d/1Wfvf3UCRwgWRfdjzdeI-WojFVQnqcfFqo9b4Fxel
 
 https://docs.google.com/document/d/12cpUu2E6-4XPxnFjLnVyIjVQwu8zYeirI_o9Gp50ooU/edit#heading=h.h3zoyabhqjjx
 
-Digital Artifact Preview:
+# Digital Artifact Preview:
 
 _Main Menu_
 ![Main_Menu_Preview](https://user-images.githubusercontent.com/44090683/54359858-6ca17680-465b-11e9-9efc-4f23bea73bc0.png)
