@@ -94,7 +94,7 @@ Navigation Brochure Flow
 ![Brochure flow](https://user-images.githubusercontent.com/36270302/54370435-864cb900-466f-11e9-8aa8-58f3c70a213d.png)
 
 Final Navigation Brochure
-![Brochure Design FINAL V2](https://user-images.githubusercontent.com/36270302/54370409-7af98d80-466f-11e9-88c4-3b668dcd264b.png)
+![Brochure Design FINAL V2](https://user-images.githubusercontent.com/36270302/54372677-b6965680-4673-11e9-859c-a7bc07315040.png)
 
 # Aaron:
 
