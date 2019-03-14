@@ -95,6 +95,7 @@ Navigation Brochure Flow
 
 Final Navigation Brochure
 ![Brochure Design FINAL V2](https://user-images.githubusercontent.com/36270302/54372677-b6965680-4673-11e9-859c-a7bc07315040.png)
+<img width="739" alt="bROCHURE 3d" src="https://user-images.githubusercontent.com/36270302/54373262-d9753a80-4674-11e9-80c9-18b126b9345e.PNG">
 
 # Aaron:
 
