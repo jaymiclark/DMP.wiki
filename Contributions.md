@@ -106,9 +106,6 @@ Table:
 ![Room_Layout](https://user-images.githubusercontent.com/44090755/54392856-8b762c00-46a0-11e9-8908-1553ef1f1f71.png)
 
 
-
-
-
 ## Sprint 2:
 Sink & Taps:
 ![Sink&Taps](https://user-images.githubusercontent.com/44090755/54393069-266f0600-46a1-11e9-87fb-6d6413a4dd04.png)
@@ -142,10 +139,81 @@ Bath Mat:
 ![Bath_Mat](https://user-images.githubusercontent.com/44090755/54394909-28879380-46a6-11e9-8276-9b9d9f25fda5.png)
 Ceiling Light:
 ![Ceiling Light](https://user-images.githubusercontent.com/44090755/54395179-004c6480-46a7-11e9-81d4-282c37b69c04.png)
+Door:
+![Door](https://user-images.githubusercontent.com/44090755/54395224-2540d780-46a7-11e9-8abd-3907f663b544.png)
+Balcony Window:
+![Balcony Window](https://user-images.githubusercontent.com/44090755/54395308-646f2880-46a7-11e9-8c9f-946b95f697d0.png)
+Balcony:
+![Balcony](https://user-images.githubusercontent.com/44090755/54395354-81a3f700-46a7-11e9-8086-5454b568db5d.png)
+
+
+Standard Room (Untextured):
+![Standard Room](https://user-images.githubusercontent.com/44090755/54395609-2e7e7400-46a8-11e9-9832-299ae1a97286.png)
+
+Luxury Room (Untextured):
+![LuxuryRoom](https://user-images.githubusercontent.com/44090755/54395679-6a193e00-46a8-11e9-8870-0dfb28c9ca83.png)
+
 
 
 
 ## Sprint 4:
+Standard Room Textured in Unity:
+![image](https://user-images.githubusercontent.com/44090755/54395762-acdb1600-46a8-11e9-8367-d04b98dba0ad.png)
+
+![image](https://user-images.githubusercontent.com/44090755/54395828-d85e0080-46a8-11e9-829e-8be5cb153055.png)
+
+![image](https://user-images.githubusercontent.com/44090755/54395880-faf01980-46a8-11e9-98cf-6d77d77943a9.png)
+
+![image](https://user-images.githubusercontent.com/44090755/54395918-1fe48c80-46a9-11e9-922b-a5c00120e31d.png)
+
+#Bar Environment:
+Modelling for bar environment began.
+Bar Stool:
+![Bar Stool](https://user-images.githubusercontent.com/44090755/54396017-6c2fcc80-46a9-11e9-9698-bc88212c1162.png)
+Bottle:
+![Beer Bottle](https://user-images.githubusercontent.com/44090755/54396048-89649b00-46a9-11e9-825e-836515be465f.png)
+Fridge:
+![Fridge](https://user-images.githubusercontent.com/44090755/54396102-bfa21a80-46a9-11e9-8f4f-8665048d0697.png)
+Bottle Display:
+![Display](https://user-images.githubusercontent.com/44090755/54396140-e1030680-46a9-11e9-9be7-1c05a020f626.png)
+Bar Signs:
+![Bar Sign](https://user-images.githubusercontent.com/44090755/54396171-042db600-46aa-11e9-8560-b6ad92714ee9.png)
+![image](https://user-images.githubusercontent.com/44090755/54396348-90d87400-46aa-11e9-9ae8-58864f763bba.png)
+Bar Tap:
+![Pump](https://user-images.githubusercontent.com/44090755/54396200-1b6ca380-46aa-11e9-83f1-0173f5d24d10.png)
+Bar Table:
+![Bar Table](https://user-images.githubusercontent.com/44090755/54396243-39d29f00-46aa-11e9-850f-fc8a991d14b0.png)
+BarDoors:
+![BarDoor](https://user-images.githubusercontent.com/44090755/54396273-5373e680-46aa-11e9-92a1-c466619f762a.png)
+![LargeDoors](https://user-images.githubusercontent.com/44090755/54396312-743c3c00-46aa-11e9-9b11-e0e43f046e61.png)
+Bar Windows:
+![Windows](https://user-images.githubusercontent.com/44090755/54396427-cf6e2e80-46aa-11e9-820f-9ddb5f8aade1.png)
+Bar (Untextured)
+![Bar](https://user-images.githubusercontent.com/44090755/54396380-aea5d900-46aa-11e9-849b-7bfadd883e3c.png)
+
+Bar (Textured):
+
+![FrontDoorView](https://user-images.githubusercontent.com/44090755/54396510-1cea9b80-46ab-11e9-9915-1b73742c57cc.png)
+
+![Chair](https://user-images.githubusercontent.com/44090755/54396531-2d9b1180-46ab-11e9-8154-3a4354adeb20.png)
+
+![BeerPumps](https://user-images.githubusercontent.com/44090755/54396552-4a374980-46ab-11e9-9cdb-0443fef5cc33.png)
+
+*issues came about when texturing the bottles in unity and had to be left black to keep on schedule.*
+![Display](https://user-images.githubusercontent.com/44090755/54396577-6cc96280-46ab-11e9-8fb8-320d44668f63.png)
+
+![BarSign and walls](https://user-images.githubusercontent.com/44090755/54396658-a8642c80-46ab-11e9-9dbd-518641844353.png)
+
+![ExitSign](https://user-images.githubusercontent.com/44090755/54396748-efeab880-46ab-11e9-8355-c022cea0700c.png)
+
+![Bar View](https://user-images.githubusercontent.com/44090755/54396771-055fe280-46ac-11e9-9bed-df6b18a3f60f.png)
+
+
+#Ping Pong Table
+Table top texture was added to the final project by Winson.
+
+![PingPongTable](https://user-images.githubusercontent.com/44090755/54396848-566fd680-46ac-11e9-96ee-7f89e3297306.png)
+
 
 # Harry
 
