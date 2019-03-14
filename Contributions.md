@@ -3,77 +3,98 @@ The contributions page will detail all of the individual contributions made towa
 # Jaymi:
 
 ## Sprint 1:
+Superior Bedroom Floorplan
+![Superior Room Layout](https://user-images.githubusercontent.com/36270302/54370534-aed4b300-466f-11e9-8c55-e0137a0e9e98.png)
+
 AirCon
-https://drive.google.com/file/d/1eEPSXHiRrUmVtbUnlnH1sdLar9N4cRQO/view?usp=sharing
 ![aircon unit](https://user-images.githubusercontent.com/44090683/53243597-57f74180-36a0-11e9-93ec-3023569662ac.png)
 
 Bedside Lamps
-https://drive.google.com/file/d/1P_BQAv5tea7ANG74S-NEU4KD6aAoCial/view?usp=sharing
+![Bedside Lamp](https://user-images.githubusercontent.com/36270302/54369743-5cdf5d80-466e-11e9-98c8-871a74014013.png)
 
 Desk/Mini-Fridge
-https://drive.google.com/file/d/1PqYprEBr2zEEyD2iVif2e3t5KZsvf0WP/view?usp=sharing
+![Desk and mini fridge](https://user-images.githubusercontent.com/36270302/54369822-800a0d00-466e-11e9-8d29-ce0301d47714.png)
 
 Desk Chair
-https://drive.google.com/file/d/1OQJnvvvpUf6po9-81EtShBTOxotieK63/view?usp=sharing
+![desk chair](https://user-images.githubusercontent.com/36270302/54369846-87c9b180-466e-11e9-890c-6fc5d554eb70.png)
 
 Flat-screen TV
-https://drive.google.com/file/d/1fGKXMWFrEpW1bMTQw4xxKCkmikgpiEjY/view?usp=sharing
+![Flatscreen TV](https://user-images.githubusercontent.com/36270302/54369873-92844680-466e-11e9-8191-86a583b1a358.png)
 
 Bedside Table
-https://drive.google.com/file/d/14I05Nn750UpDRKRQHl-_M8pfiCXveiAb/view?usp=sharing
+![Floating Bedside Table](https://user-images.githubusercontent.com/36270302/54369920-a5971680-466e-11e9-9532-746a4e8d5537.png)
 
 Superior Bed
-https://drive.google.com/file/d/1FQMQop_2VHN6pxnMIwTrPeObu_idBIOl/view?usp=sharing
+![Superior Bed](https://user-images.githubusercontent.com/36270302/54369942-ac258e00-466e-11e9-8001-2b3476b30c3b.png)
 
 Tea and Coffee Set
-https://drive.google.com/file/d/15NEl9kfxUhw8p_ejOQRIG9BwHyEv5ri4/view?usp=sharing
+![Tea and Coffee Set](https://user-images.githubusercontent.com/36270302/54369956-b34c9c00-466e-11e9-8505-1d551dc34d26.png)
 
 Abstract Canvas
-https://drive.google.com/file/d/14AW7R1v1OgR5sWmFZLW8_C0CjNDq6XD_/view?usp=sharing
+![Abstract Canvas](https://user-images.githubusercontent.com/36270302/54369972-b9db1380-466e-11e9-9c72-959564e597dd.png)
 
 Rug
-https://drive.google.com/file/d/1j_HPyGl0GNNddjkiwKnJ7XfidU7caKyU/view?usp=sharing
+![rug](https://user-images.githubusercontent.com/36270302/54369991-c2cbe500-466e-11e9-9e35-cbdb4e53b41a.png)
 
 Plant
-https://drive.google.com/file/d/1hY6jDtsepPr_Um2nySo_Wbo7MezW3l6h/view?usp=sharing
+![plant](https://user-images.githubusercontent.com/36270302/54370009-cbbcb680-466e-11e9-873f-053a4f152a98.png)
 
 Safe
-https://drive.google.com/file/d/1IZ5JN1dEG_7qvLF_rCFZHu1ievzCXAzB/view?usp=sharing
+![safe](https://user-images.githubusercontent.com/36270302/54370013-d24b2e00-466e-11e9-8261-110da68fe0f1.png)
 
 Wardrobe
-https://drive.google.com/file/d/15zaGBpvcCZNA5WicQCp75WFqTHFBDIjP/view?usp=sharing
+![wardrobe](https://user-images.githubusercontent.com/36270302/54370028-d8410f00-466e-11e9-8853-68d67a4f3749.png)
 
 Mirror
-https://drive.google.com/file/d/1R-UyrC0l5kD68ArIMBkGpL7RwNtTl6Rc/view?usp=sharing
+![mirror](https://user-images.githubusercontent.com/36270302/54370047-e000b380-466e-11e9-8fe8-7ca76852b799.png)
 
 ## Sprint 2:
 Bathroom door
-https://drive.google.com/file/d/1GQiqXNXvD0LdzMSPKsdBc9MyeGV9_73v/view?usp=sharing
+![bathroomdoor](https://user-images.githubusercontent.com/36270302/54370073-ea22b200-466e-11e9-9f11-5ed55886aa31.png)
 
 Bathroom sink
-https://drive.google.com/file/d/1CMfSrfc0jmAqxB4V-HFuzxU5Aln_DsP0/view?usp=sharing
+![bathroom sink](https://user-images.githubusercontent.com/36270302/54370085-ef7ffc80-466e-11e9-8f04-09344a7609d4.png)
 
 Bath/shower
-https://drive.google.com/file/d/1N-H8NhkBA5NvJtfyTl2GWY6IgeAZYdMR/view?usp=sharing
+![bath](https://user-images.githubusercontent.com/36270302/54370103-f60e7400-466e-11e9-8b6d-1875165c802f.png)
 
 Toilet
-https://drive.google.com/file/d/1imQrijXquzXzPj2sws-RcN4dhaRF0XRn/view?usp=sharing
+![toilet](https://user-images.githubusercontent.com/36270302/54370118-fd358200-466e-11e9-996d-0b7bc124f4da.png)
 
 Balcony Doors
-https://drive.google.com/file/d/1SNM5cZzmBbf3EEoHbT6QjS8R7oiUizCY/view?usp=sharing
+![balcony doors](https://user-images.githubusercontent.com/36270302/54370140-09214400-466f-11e9-9c23-48f4130a109b.png)
 
 Balcony View
-https://drive.google.com/file/d/1XuPvqVDXXxRx-zO6rnfaZYs3LB1SNbHu/view?usp=sharing
+![Balcony View](https://user-images.githubusercontent.com/36270302/54370155-0de5f800-466f-11e9-8280-1a1ba8f59da9.png)
 
 Pool Bar
-https://drive.google.com/file/d/1y8kbw17Mu8o0Tv2Bvxq9hOm1TCwjfGbE/view?usp=sharing
+![pool bar](https://user-images.githubusercontent.com/36270302/54370174-176f6000-466f-11e9-97ec-88c34da522f3.png)
+
+Sun Lounger
+![sun lounger](https://user-images.githubusercontent.com/36270302/54370585-c318b000-466f-11e9-863d-1b5291ae16c8.png)
+
+Umbrellas/Parasols
+![umbrella](https://user-images.githubusercontent.com/36270302/54370606-cca21800-466f-11e9-9568-af40b579f53b.png)
 
 "Coming Soon" Brochure
-https://drive.google.com/file/d/1Re8lSxualUUSQwuqWFOtOAjaylMekPle/view?usp=sharing
+![Brochure Design COMING SOON](https://user-images.githubusercontent.com/36270302/54370190-1e966e00-466f-11e9-940b-ff9ae2eb5488.png)
 
 ## Sprint 3:
+User Journey Flowchart:
+![UserFlow](https://user-images.githubusercontent.com/36270302/54371052-aa5cca00-4670-11e9-86ef-5141c922ca75.PNG)
+
+Deluxe Room Model
+<img width="654" alt="deluxeroom" src="https://user-images.githubusercontent.com/36270302/54370330-556c8400-466f-11e9-90a2-b77f2a032a97.png">
+<img width="653" alt="deluxeroom2" src="https://user-images.githubusercontent.com/36270302/54370348-5c939200-466f-11e9-8c0d-d303c0d9d22c.png">
+<img width="651" alt="deluxeroom3" src="https://user-images.githubusercontent.com/36270302/54370365-64ebcd00-466f-11e9-8862-cbf8a4156d0a.png">
+<img width="649" alt="deluxeroom4" src="https://user-images.githubusercontent.com/36270302/54370377-6a491780-466f-11e9-9116-694e8683445a.png">
 
 ## Sprint 4:
+Navigation Brochure Flow
+![Brochure flow](https://user-images.githubusercontent.com/36270302/54370435-864cb900-466f-11e9-8aa8-58f3c70a213d.png)
+
+Final Navigation Brochure
+![Brochure Design FINAL V2](https://user-images.githubusercontent.com/36270302/54370409-7af98d80-466f-11e9-88c4-3b668dcd264b.png)
 
 # Aaron:
 
