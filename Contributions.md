@@ -263,44 +263,50 @@ Shower flooring - standard room
 ![Shower_Floor_Surface_Area_](https://user-images.githubusercontent.com/44290591/54434561-77750d80-4726-11e9-99d6-afe58b65fbc4.jpg)
 https://drive.google.com/file/d/1s8YgYrCK19R11D44_tovOD83zDu40KG2/view?usp=drivesdk
 
-
-Single bed x2 - standard room
-https://drive.google.com/file/d/1PY8_7ENh9YXzVQqL9vejA5MOGrgzYOPe/view?usp=drivesdk
-
-
 Shower head - standard room
+
+![Shower_Head_On_Wall](https://user-images.githubusercontent.com/44290591/54437757-3d5b3a00-472d-11e9-8515-2d7472eff586.jpg)
 https://drive.google.com/file/d/1gXi8_uDhOYbjdMCPSstk1Env_Jlu4JE-/view?usp=drivesdk
 
 
 Bedside table - standard room
+
+![Beside_Table_Whamzy_Resort_Standard_Room](https://user-images.githubusercontent.com/44290591/54437815-65e33400-472d-11e9-9c1f-9655017e30a3.jpg)
 https://drive.google.com/file/d/1mLe8_QrFfAJzzcVFstzd5xjZWDBohes6/view?usp=drivesdk
 
 
 Tv table - standard room
+![Tv_Table_](https://user-images.githubusercontent.com/44290591/54437979-b6f32800-472d-11e9-8ee3-1e640442a893.jpg)
 https://drive.google.com/file/d/19Fluv-XSHcFzy7KJeYKT44MWFsDfsmPC/view?usp=drivesdk
 
 
 Air con - standard room 
+![Air_Con](https://user-images.githubusercontent.com/44290591/54438061-d8ecaa80-472d-11e9-9e02-0ab1718ac227.jpg)
 https://drive.google.com/file/d/1bjxoe7Uk6lsf-n2BsQimJVy_w7xQNusn/view?usp=drivesdk
 
 
 Kettle - standard room 
+![Kettle](https://user-images.githubusercontent.com/44290591/54439055-ec991080-472f-11e9-8e5b-4d7c330dcdf9.jpg)
 https://drive.google.com/file/d/12-acIKPFTcrqvSjQaAlIZfMlu-jtLaA9/view?usp=drivesdk
 
 
 Mugs - standard room 
+![Mugs](https://user-images.githubusercontent.com/44290591/54439478-c45de180-4730-11e9-8065-bd5ab85fcda7.jpg)
 https://drive.google.com/file/d/1vEjw9MP3Nl0cZw2T8HPMCx2NIpYesDNL/view?usp=drivesdk
 
 
 Lights - standard room 
+![Lights_](https://user-images.githubusercontent.com/44290591/54439802-6da4d780-4731-11e9-933f-cd5c97511b8c.jpg)
 https://drive.google.com/file/d/10KOcqHT9nF8ZAp1fdYIcW3IXV-BcQ9Am/view?usp=drivesdk
 
 
 Tap and sink - standard room 
+![Tap_And_Sink](https://user-images.githubusercontent.com/44290591/54440162-181cfa80-4732-11e9-8262-09549734493e.jpg)
 https://drive.google.com/file/d/1baBifclMsG-pVQRpgPGLxqSDLypCgoYb/view?usp=drivesdk
 
 
 Restaurant bar 
+![Restaurant_Bar_](https://user-images.githubusercontent.com/44290591/54440234-34b93280-4732-11e9-952d-9ad1544d76d7.jpg)
 https://drive.google.com/file/d/1wIxQgPCyayRLR2GlxC3Gyu7QJyc3Ug9s/view?usp=drivesdk
 
 
@@ -444,11 +450,3 @@ _JetSki Activity Skybox_
 ![contribution 4](https://user-images.githubusercontent.com/44090683/53210566-306b8f00-3636-11e9-8a9e-aea91d4d7158.png)
 
 ## Sprint 4:
-
-* Table Tennis activity has been implemented.
-
-* THe UI from the design team  has been imported over into unity, and implemented for VR.
-
-* White Box Testing has been carried out.
-
-* The digital artefact has been completed.
