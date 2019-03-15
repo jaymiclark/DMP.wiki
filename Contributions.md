@@ -255,10 +255,12 @@ https://drive.google.com/file/d/1sWRBeUeA938aFmIVTmEjJNa4Eo83PHTP/view?usp=drive
 
 
 Shower curtain - standard room 
+![Shower_Curtain_](https://user-images.githubusercontent.com/44290591/54433589-295f0a80-4724-11e9-8810-34e1fbb1600c.jpg)
 https://drive.google.com/file/d/1bsCLgZDt5AWPRYT1-JAs6DmV3XIKfbST/view?usp=drivesdk
 
 
 Shower flooring - standard room 
+![Shower_Floor_Surface_Area_](https://user-images.githubusercontent.com/44290591/54434561-77750d80-4726-11e9-99d6-afe58b65fbc4.jpg)
 https://drive.google.com/file/d/1s8YgYrCK19R11D44_tovOD83zDu40KG2/view?usp=drivesdk
 
 
