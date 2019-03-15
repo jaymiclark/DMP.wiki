@@ -109,51 +109,64 @@ Table:
 ## Sprint 2:
 Sink & Taps:
 ![Sink&Taps](https://user-images.githubusercontent.com/44090755/54393069-266f0600-46a1-11e9-87fb-6d6413a4dd04.png)
+
 Taps:
 ![Taps](https://user-images.githubusercontent.com/44090755/54393129-53231d80-46a1-11e9-8363-932c6ba088d2.png)
+
 Toilet:
 ![Toilet](https://user-images.githubusercontent.com/44090755/54393902-4a334b80-46a3-11e9-97c7-b25b9ac6cc52.png)
+
 Bath:
 ![Bath](https://user-images.githubusercontent.com/44090755/54394053-aeeea600-46a3-11e9-95c8-f6f92019de12.png)
+
 Bed Side Lamp:
 ![Light](https://user-images.githubusercontent.com/44090755/54394119-db0a2700-46a3-11e9-9f9f-ec0986fbb0a0.png)
+
 Bedside Table:
 ![Bedside Table](https://user-images.githubusercontent.com/44090755/54394417-b6627f00-46a4-11e9-8c07-1d8bbfc35410.png)
+
 Chair:
 ![Chair](https://user-images.githubusercontent.com/44090755/54394485-e0b43c80-46a4-11e9-8c6e-02c226efb942.png)
+
 Bed:
 ![BedFrame](https://user-images.githubusercontent.com/44090755/54394667-78198f80-46a5-11e9-8b73-37f0d1b23258.png)
+
 TV:
 ![TV](https://user-images.githubusercontent.com/44090755/54394612-4f919580-46a5-11e9-9699-002af5853799.png)
 
 ## Sprint 3:
 Standard Sink + Mirror and Glass (mirror and glass were added to previous sink in last sprint)
 ![S_Sink](https://user-images.githubusercontent.com/44090755/54394715-94b5c780-46a5-11e9-930c-2abe1edb3e45.png)
+
 Dressing Table:
 ![DressingTable](https://user-images.githubusercontent.com/44090755/54394764-ba42d100-46a5-11e9-9685-350521ba36b0.png)
+
 Bean Bag:
 ![BeanBag](https://user-images.githubusercontent.com/44090755/54394818-de9ead80-46a5-11e9-8e21-d25f0872ae8d.png)
+
 Bedroom Carpet:
 ![Carpet](https://user-images.githubusercontent.com/44090755/54394867-09890180-46a6-11e9-8b1e-9d903f67bb3f.png)
+
 Bath Mat:
 ![Bath_Mat](https://user-images.githubusercontent.com/44090755/54394909-28879380-46a6-11e9-8276-9b9d9f25fda5.png)
+
 Ceiling Light:
 ![Ceiling Light](https://user-images.githubusercontent.com/44090755/54395179-004c6480-46a7-11e9-81d4-282c37b69c04.png)
+
 Door:
 ![Door](https://user-images.githubusercontent.com/44090755/54395224-2540d780-46a7-11e9-8abd-3907f663b544.png)
+
 Balcony Window:
 ![Balcony Window](https://user-images.githubusercontent.com/44090755/54395308-646f2880-46a7-11e9-8c9f-946b95f697d0.png)
+
 Balcony:
 ![Balcony](https://user-images.githubusercontent.com/44090755/54395354-81a3f700-46a7-11e9-8086-5454b568db5d.png)
-
 
 Standard Room (Untextured):
 ![Standard Room](https://user-images.githubusercontent.com/44090755/54395609-2e7e7400-46a8-11e9-9832-299ae1a97286.png)
 
 Luxury Room (Untextured):
 ![LuxuryRoom](https://user-images.githubusercontent.com/44090755/54395679-6a193e00-46a8-11e9-8870-0dfb28c9ca83.png)
-
-
 
 
 ## Sprint 4:
@@ -166,28 +179,39 @@ Standard Room Textured in Unity:
 
 ![image](https://user-images.githubusercontent.com/44090755/54395918-1fe48c80-46a9-11e9-922b-a5c00120e31d.png)
 
-#Bar Environment:
+### Bar Environment:
 Modelling for bar environment began.
+
 Bar Stool:
 ![Bar Stool](https://user-images.githubusercontent.com/44090755/54396017-6c2fcc80-46a9-11e9-9698-bc88212c1162.png)
+
 Bottle:
 ![Beer Bottle](https://user-images.githubusercontent.com/44090755/54396048-89649b00-46a9-11e9-825e-836515be465f.png)
+
 Fridge:
 ![Fridge](https://user-images.githubusercontent.com/44090755/54396102-bfa21a80-46a9-11e9-8f4f-8665048d0697.png)
+
 Bottle Display:
 ![Display](https://user-images.githubusercontent.com/44090755/54396140-e1030680-46a9-11e9-9be7-1c05a020f626.png)
+
 Bar Signs:
 ![Bar Sign](https://user-images.githubusercontent.com/44090755/54396171-042db600-46aa-11e9-8560-b6ad92714ee9.png)
+
 ![image](https://user-images.githubusercontent.com/44090755/54396348-90d87400-46aa-11e9-9ae8-58864f763bba.png)
+
 Bar Tap:
 ![Pump](https://user-images.githubusercontent.com/44090755/54396200-1b6ca380-46aa-11e9-83f1-0173f5d24d10.png)
+
 Bar Table:
 ![Bar Table](https://user-images.githubusercontent.com/44090755/54396243-39d29f00-46aa-11e9-850f-fc8a991d14b0.png)
+
 BarDoors:
 ![BarDoor](https://user-images.githubusercontent.com/44090755/54396273-5373e680-46aa-11e9-92a1-c466619f762a.png)
+
 ![LargeDoors](https://user-images.githubusercontent.com/44090755/54396312-743c3c00-46aa-11e9-9b11-e0e43f046e61.png)
 Bar Windows:
 ![Windows](https://user-images.githubusercontent.com/44090755/54396427-cf6e2e80-46aa-11e9-820f-9ddb5f8aade1.png)
+
 Bar (Untextured)
 ![Bar](https://user-images.githubusercontent.com/44090755/54396380-aea5d900-46aa-11e9-849b-7bfadd883e3c.png)
 
