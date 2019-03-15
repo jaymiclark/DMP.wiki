@@ -444,3 +444,11 @@ _JetSki Activity Skybox_
 ![contribution 4](https://user-images.githubusercontent.com/44090683/53210566-306b8f00-3636-11e9-8a9e-aea91d4d7158.png)
 
 ## Sprint 4:
+
+* Table Tennis activity has been implemented.
+
+* THe UI from the design team  has been imported over into unity, and implemented for VR.
+
+* White Box Testing has been carried out.
+
+* The digital artefact has been completed.
