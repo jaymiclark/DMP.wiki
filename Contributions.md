@@ -311,72 +311,101 @@ https://drive.google.com/file/d/1wIxQgPCyayRLR2GlxC3Gyu7QJyc3Ug9s/view?usp=drive
 
 
 Table - standard room 
+![Table](https://user-images.githubusercontent.com/44290591/54465647-1a07ad80-4774-11e9-95f5-30ff30bacdd8.jpg)
 https://drive.google.com/file/d/1TxlTJv9Ss6g4MaxSH7u3sa0T32ZylHor/view?usp=drivesdk
 
 
 Restaurant center piece 
+![Restaurant_Centre_Piece_](https://user-images.githubusercontent.com/44290591/54465671-3ad00300-4774-11e9-9419-6034830018d0.jpg)
 https://drive.google.com/file/d/1OJILUGuH9HvytSK_9Zv-B39s3JNkZZpY/view?usp=drivesdk
 
 
 Beach ball 
+![Beach_Ball](https://user-images.githubusercontent.com/44290591/54465705-6f43bf00-4774-11e9-9004-a457c16f12b7.jpg)
 https://drive.google.com/file/d/1fRzESL2IZyCS8DhSGWqzy9L-bmYtWH8o/view?usp=drivesdk
 
 
 Weather UI 
+![Screenshot 2019-03-15 at 22 50 42](https://user-images.githubusercontent.com/44290591/54465779-d3668300-4774-11e9-95cd-5c9ae2e0306e.png)
 https://drive.google.com/file/d/1-yyXrAPjMfd_DnbV3hlCrf_pKHWJrgH3/view?usp=drivesdk
 
 
-Table tennis 🏓 
+Table tennis 
+![Table_Tennis_](https://user-images.githubusercontent.com/44290591/54465828-090b6c00-4775-11e9-8220-39476dd03685.jpg)
 https://drive.google.com/file/d/1Ka_hJFW6bLxbJZfI1mXODmihPItzx1ye/view?usp=drivesdk
 
 
 Chess board 
+![Chess_Board](https://user-images.githubusercontent.com/44290591/54465863-3526ed00-4775-11e9-912e-ccf56a24b4b1.jpg)
 https://drive.google.com/file/d/1tzkPuDVv-2wCEROHbQYoQ5yYVzTBQFvx/view?usp=drivesdk
 
 
 Window and curtains - standard room
+![Curtains_And_Window](https://user-images.githubusercontent.com/44290591/54465882-4e2f9e00-4775-11e9-81f5-afa52eba2a70.jpg)
 https://drive.google.com/file/d/12ijVs0JjSvQ9ZQhtIIwj496fWog2FBW_/view?usp=drivesdk
 
 
 Window lock 
+![Window_Handle_](https://user-images.githubusercontent.com/44290591/54465923-70292080-4775-11e9-8d10-d26c6fb4d886.jpg)
 https://drive.google.com/file/d/1w51FTwiopmoF_lGTcAlDCAgbub7k8V24/view?usp=drivesdk
 
 
 Table and chairs - restaurant  
+![Table_and_Chairs](https://user-images.githubusercontent.com/44290591/54465962-9bac0b00-4775-11e9-87c7-677c0e50f423.jpg)
 https://drive.google.com/file/d/1iIircopQV9121eFnKouyCYg7bfLhFm6g/view?usp=drivesdk
 
 
+
 Restaurant plan 
+![Restaurant_Plan](https://user-images.githubusercontent.com/44290591/54465992-baaa9d00-4775-11e9-90a5-26734c85ed71.jpg)
 https://drive.google.com/file/d/1As6E3_jbZ1tL8r0Ww1QcyeBfejEx5qWu/view?usp=drivesdk
 
 UI menu 
 
 Room select x2
+![Screenshot 2019-03-15 at 22 58 51](https://user-images.githubusercontent.com/44290591/54466049-fa718480-4775-11e9-97bb-7b9e2c93721f.png)
 https://drive.google.com/file/d/1WLi6FPV1jrIpLGKzw3Vsg8fHFRO35upq/view?usp=drivesdk
 
 
 VR
+
+![Screenshot 2019-03-15 at 23 00 51](https://user-images.githubusercontent.com/44290591/54466110-47555b00-4776-11e9-8889-272faa287759.png)
 https://drive.google.com/file/d/1yDSljuD8ReEJsfHuAiNkmOTI_jfN6VpZ/view?usp=drivesdk
 
 
 Back 
+![Screenshot 2019-03-15 at 23 02 28](https://user-images.githubusercontent.com/44290591/54466291-04e04e00-4777-11e9-892a-b38da8b80da6.png)
 https://drive.google.com/file/d/1kGm4oDU_mUMUxbH9fzXQiT5Ys3sRUWim/view?usp=drivesdk
 
 
 ## Sprint 3:
 
+Beta Video
+
+https://www.youtube.com/watch?v=IbyCy-OOSTc&t=1s
+
 Whamzy UI + Logo watermark  
+
+![Screenshot 2019-03-15 at 23 05 03](https://user-images.githubusercontent.com/44290591/54466242-cd71a180-4776-11e9-83a7-68367c5162d2.png)
 https://drive.google.com/file/d/1JaJD0liTYnKVJKOfj5-6dUQx1OGKiuT0/view?usp=drivesdk
 
 Whamzy font
+
+![Screenshot 2019-03-15 at 23 05 45](https://user-images.githubusercontent.com/44290591/54466265-e9754300-4776-11e9-8dff-4462ed133d54.png)
 https://drive.google.com/file/d/13ttczvMt-F3JQzSV1BoG0OQbflfZZCgz/view?usp=drivesd
 
 Info pop up Ui
+
+![Screenshot 2019-03-15 at 23 07 59](https://user-images.githubusercontent.com/44290591/54466340-38bb7380-4777-11e9-8845-7062e030e125.png)
 https://drive.google.com/file/d/1FP_nrC-2cXdkTgmFHLi3PYmqtMnakYkN/view?usp=drivesdk
 ![](https://drive.google.com/file/d/1FP_nrC-2cXdkTgmFHLi3PYmqtMnakYkN/view?usp=drivesdk)
 
 
 ## Sprint 4:
+Ambient Background music for VR - Royalty Free
+https://www.melodyloops.com/tracks/relaxation-yoga/
+
+
 
 # Winson:
 
